@@ -1,44 +1,173 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="scroll-smooth">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>مطعم صبحي كابر</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطعم صبحي كابر | مذاق شرقي من قلب القاهرة</title>
+  <link rel="stylesheet" href="css/output.css" />
 </head>
-<body>
-  <div class="nav">
-    <div class="logo">صبحي كابر</div>
-    <div class="links">
-      <a href="#hero">الرئيسية</a>
-      <a href="#about">عن المكان</a>
-      <a href="#location">العنوان</a>
+
+<body >
+
+  <!-- Navbar -->
+  <nav class="sticky top-0  bg-[#1C5E58] border-b-4 border-[#C26C42] shadow-sm">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-2.5 text-[#FFFDF9] font-bold text-lg">
+        <span>صبحي كابر</span>
+      </a>
+
+      <div class="flex flex-wrap items-center gap-6 text-sm font-semibold text-[#FFFDF9]">
+        <a href="#home" class="hover:text-[#F4C49B] transition">الرئيسية</a>
+        <a href="#about" class="hover:text-[#F4C49B] transition">عن المكان</a>
+        <a href="#highlights" class="hover:text-[#F4C49B] transition">الأجواء والأطباق</a>
+        <a href="#location" class="hover:text-[#F4C49B] transition">العنوان</a>
+      </div>
     </div>
-  </div>
+  </nav>
 
-  <div id="hero" class="hero">
-    <h1>مطعم صبحي كابر</h1>
-    <p>أطباق شرقية ومشويات في أجواء مصرية دافئة بقلب روض الفرج.</p>
+  <!-- Hero Section -->
+  <header id="home" class="bg-[#EFE8DC] py-16 md:py-24 border-b border-[#DFD5C7]">
+    <div class="max-w-6xl mx-auto px-5 flex flex-col lg:flex-row items-center justify-between gap-12">
+      <div class="lg:w-1/2">
+        <span class="inline-block px-3 py-1 mb-3  font-bold  text-[#4A7C62]">
+          حكاية مذاق من قلب القاهرة
+        </span>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-[#1C5E58] mb-4 leading-tight">
+          مطعم صبحي كابر
+        </h1>
+        <p class="text-lg text-[#58615C] mb-6 max-w-xl">
+          وجهة للمأكولات الشرقية والمشويات في أجواء مصرية دافئة تجمع العائلة والأصدقاء، مع تجربة واضحة ومريحة من لحظة
+          الوصول حتى التقديم.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#about"
+            class="px-6 py-3 rounded-lg font-bold bg-[#1C5E58] text-[#FFFDF9] hover:bg-[#4A7C62] transition">
+            اكتشف المكان
+          </a>
+          <a href="https://maps.app.goo.gl/ojBj59NE7pSWhmPS8" target="_blank" rel="noopener noreferrer"
+            class="px-6 py-3 rounded-lg font-bold bg-[#C26C42] text-[#FFFDF9] hover:opacity-90 transition">
+            افتح العنوان على الخريطة
+          </a>
+        </div>
+      </div>
 
-    <div class="hero-img-box">
-      <img src="img/images.jpg" alt="مطعم صبحي كابر" class="hero-img">
+      <div class="lg:w-1/2 w-full relative pt-6">
+        <!-- سحابة الكلام فوق الصورة -->
+        <div
+          class="absolute -top-2 right-6 z-10 bg-[#FFFDF9] text-[#1C5E58] border-2 border-[#C26C42] px-5 py-2 rounded-full shadow-md font-extrabold text-sm md:text-base">
+          <span>يا بركة دعاكي يا أما </span>
+          <span
+            class="block w-3 h-3 bg-[#FFFDF9] border-b-2 border-r-2 border-[#C26C42] rotate-45 absolute -bottom-2 right-8"></span>
+        </div>
+
+        <!-- إطار الصورة -->
+        <div
+          class="bg-[#FFFDF9] p-3 rounded-2xl border border-[#DFD5C7] shadow-lg transition duration-300 hover:-translate-y-1">
+          <img src="img/images.jpg" alt="مطعم صبحي كابر" class="w-full h-72 md:h-80 object-cover rounded-xl" />
+        </div>
+      </div>
     </div>
+  </header>
 
-    <div class="hero-btn-wrap">
-      <a href="https://maps.app.goo.gl/ojBj59NE7pSWhmPS8" class="btn">اكتشف المكان</a>
+  <main>
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-20">
+      <div class="max-w-6xl mx-auto px-5">
+        <div
+          class="bg-[#FFFDF9] rounded-2xl p-6 md:p-10 border border-[#DFD5C7] border-r-4 border-r-[#1C5E58] shadow-sm">
+          <h2 class="text-2xl md:text-3xl font-extrabold text-[#1C5E58] mb-4">عن المكان</h2>
+          <p class="text-[#58615C] text-base md:text-lg mb-4">
+            يُعد مطعم صبحي كابر من أبرز الأماكن التي تقدم الأطباق الشرقية والمشويات في القاهرة الكبرى، حيث يعتمد على
+            مزارع خاصة لتوفير اللحوم والخضروات الطازجة والحفاظ على مستوى ثابت من الجودة والضيافة.
+          </p>
+          <p class="text-[#58615C] text-base md:text-lg mb-8">
+            صُممت تجربة المكان لتكون مريحة ومباشرة؛ يختار الضيف ما يفضله من الأطباق، ويتولى فريق العمل التجهيز والخدمة
+            في أجواء مصرية أصيلة تناسب الجلسات العائلية واللقاءات اليومية.
+          </p>
+
+          <div class="flex flex-col md:flex-row gap-5">
+            <div class="flex-1 bg-[#EFE8DC] p-5 rounded-xl border-t-4 border-t-[#1C5E58]">
+              <h3 class="font-bold text-[#1C5E58] text-lg mb-1">جودة وطزاجة</h3>
+              <p class="text-sm text-[#58615C]">اعتماد على مزارع خاصة لتوفير المكونات الطازجة يومياً.</p>
+            </div>
+            <div class="flex-1 bg-[#EFE8DC] p-5 rounded-xl border-t-4 border-t-[#C26C42]">
+              <h3 class="font-bold text-[#C26C42] text-lg mb-1">أجواء عائلية</h3>
+              <p class="text-sm text-[#58615C]">مساحة وجلسات مريحة ترحب بالعائلات والزوار من مختلف المناطق.</p>
+            </div>
+            <div class="flex-1 bg-[#EFE8DC] p-5 rounded-xl border-t-4 border-t-[#4A7C62]">
+              <h3 class="font-bold text-[#4A7C62] text-lg mb-1">خدمة متكاملة</h3>
+              <p class="text-sm text-[#58615C]">استقبال داخل الصالة مع تنظيم واضح للطلبات والتوصيل.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section id="highlights" class="pb-16 md:pb-20">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="mb-6">
+          <h2 class="text-2xl md:text-3xl font-extrabold text-[#1C5E58]">أبرز ما يميز التجربة</h2>
+          <p class="text-[#58615C] mt-1">نظرة سريعة على طبيعة التقديم في المكان.</p>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-5">
+          <div class="flex-1 bg-[#FFFDF9] p-6 rounded-2xl border border-[#DFD5C7] border-r-4 border-r-[#C26C42]">
+            <h3 class="text-xl font-bold text-[#C26C42] mb-2">المشويات والأطباق الشرقية</h3>
+            <p class="text-[#58615C]">
+              تشكيلة متنوعة من اللحوم المشوية والطواجن والأطباق الشرقية التي تميز هوية المطبخ المصري وتلبي أذواق الزوار.
+            </p>
+          </div>
+          <div class="flex-1 bg-[#FFFDF9] p-6 rounded-2xl border border-[#DFD5C7] border-r-4 border-r-[#4A7C62]">
+            <h3 class="text-xl font-bold text-[#4A7C62] mb-2">إيقاع عمل منظم</h3>
+            <p class="text-[#58615C]">
+              تنسيق بين المطبخ والصالة وخدمة العملاء لضمان استمرارية الخدمة وسلاسة التجربة في أوقات الإقبال.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="pb-20">
+      <div class="max-w-6xl mx-auto px-5">
+        <div
+          class="bg-[#FFFDF9] rounded-2xl p-6 md:p-10 border border-[#DFD5C7] shadow-sm flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-[#C26C42] mb-2">العنوان والموقع</h2>
+            <p class="text-[#58615C] text-base md:text-lg mb-4">
+              يقع المطعم في قلب القاهرة الكبرى بسهولة وصول للزوار من مختلف الأحياء.
+            </p>
+            <div class="inline-flex items-center gap-3 bg-[#EFE8DC] px-4 py-3 rounded-xl border border-[#DFD5C7]">
+              <span
+                class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#C26C42] text-[#FFFDF9] font-bold">
+                ⌖
+              </span>
+              <div>
+                <span class="block text-xs text-[#68716C]">العنوان</span>
+                <strong class="text-[#303635]">روض الفرج — شبرا، القاهرة</strong>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://maps.app.goo.gl/ojBj59NE7pSWhmPS8" target="_blank" rel="noopener noreferrer"
+            class="w-full lg:w-auto text-center px-6 py-3.5 rounded-xl font-bold bg-[#1C5E58] text-[#FFFDF9] hover:bg-[#4A7C62] transition">
+            الذهاب إلى الخريطة ←
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1C5E58] text-[#FFFDF9] py-6">
+    <div class="max-w-6xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="font-bold">مطعم صبحي كابر — روض الفرج، شبرا، القاهرة</div>
+      <a href="#home" class="text-sm text-[#F4C49B] hover:underline">العودة للأعلى ↑</a>
     </div>
-  </div>
+  </footer>
 
-  <div id="about" class="box">
-    <h2>عن المكان</h2>
-    <p>
-      مطعم مصري يقدم أطباقاً شرقية ومشاوي بجلسة بسيطة ومريحة للعائلة والأصدقاء، مع تجربة واضحة من اختيار الطلب حتى التقديم.
-    </p>
-  </div>
-
-  <div id="location" class="box">
-    <h2>العنوان</h2>
-    <p>روض الفرج — شبرا، القاهرة.</p>
-  </div>
 </body>
+
 </html>
